@@ -5,7 +5,7 @@ respected, the screen stayed at 120 Hz, draining the battery fast.
 
 **Fix:** Game mode is now capped at 60 Hz. With this workaround active, 60
 cannot be exceeded: the screen stays at 60 Hz and gamescope can no longer
-switch it back to 120 Hz. All changes live in your home folder — no system
+switch it back to 120 Hz. All changes live in your home folder, no system
 files touched, and system updates won't remove them.
 
 ## The changes (exact contents)
