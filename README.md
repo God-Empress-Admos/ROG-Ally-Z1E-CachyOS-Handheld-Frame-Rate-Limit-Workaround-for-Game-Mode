@@ -59,7 +59,7 @@ end
 
 ## Check it works
 
-Game mode should now run capped at 60 Hz. In a terminal:
+Game mode should now run capped at 60 Hz.
 
 ```
 journalctl --user -u gamescope-session.service | grep "selecting mode"
