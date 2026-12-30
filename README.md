@@ -8,7 +8,24 @@ cannot be exceeded: the screen stays at 60 Hz and gamescope can no longer
 switch it back to 120 Hz. All changes live in your home folder, no system
 files touched, and system updates won't remove them.
 
-## The changes (exact contents)
+The fix can be applied in two ways: **automated** (a script sets everything
+up for you) or **manual** (create the four files yourself). Both result in
+the same setup.
+
+## Automated
+
+`rog-ally-60hz-workaround.sh` applies the fix for you.
+In a terminal, run:
+
+```
+chmod +x rog-ally-60hz-workaround.sh
+./rog-ally-60hz-workaround.sh
+```
+
+Then pick **Install** or **Remove** from the menu. Picking Remove undoes the
+fix completely.
+
+## Manual
 
 **All four files below must be created, no existing file is edited or
 replaced.** (The stock game-mode script `/usr/lib/steamos/gamescope-session`
@@ -68,7 +85,7 @@ journalctl --user -u gamescope-session.service | grep "selecting mode"
 Should show only `1920x1080@60Hz`, never 120 Hz. In-game, fps will never
 exceed 60.
 
-## Undo
+## Undo (manual method)
 
 ```
 rm -rf ~/.config/systemd/user/gamescope-session.service.d \
@@ -78,4 +95,5 @@ rm -rf ~/.config/systemd/user/gamescope-session.service.d \
 systemctl --user daemon-reload
 ```
 
-Then restart game mode.
+Then restart game mode. (If you used the script, run it again and pick
+Remove instead.)
