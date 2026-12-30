@@ -14,8 +14,8 @@ the same setup.
 
 ## Automated
 
-`rog-ally-60hz-workaround.sh` applies the fix for you.
-In a terminal, run:
+The file `rog-ally-60hz-workaround.sh` applies the fix for you.
+In a terminal, go to the folder where you saved it and run:
 
 ```
 chmod +x rog-ally-60hz-workaround.sh
